@@ -10,7 +10,7 @@ KT Cloud 클라우드 인프라 4기 실무 통합 프로젝트 · 2026.08 – 2
 
 **KT Cloud 클라우드 인프라 4기 실무 통합 프로젝트 최우수팀** (2026.12.03)
 
-<p align="center"><img src="./images/award.png" alt="실무 통합 프로젝트 최우수팀 수상" width="720"></p>
+<p align="center"><img src="./images/award.png" alt="실무 통합 프로젝트 최우수팀 수상" width="900"></p>
 
 ---
 
@@ -29,7 +29,7 @@ Team Eclipse는 이 문제에 주목하여,  <br>
 | 전력 다소비 공장 | 설비별 전력 현황 조회, 임계치 초과 가능성 예측 |
 
 <!-- 서비스 화면 이미지 -->
-<p align="center"><img src="./images/service.png" alt="이클립스 포털 화면" width="720"></p>
+<p align="center"><img src="./images/service.png" alt="이클립스 포털 화면" width="900"></p>
 
 ## 🏗 아키텍처
 
@@ -80,7 +80,7 @@ Team Eclipse는 이 문제에 주목하여,  <br>
 
 ## 👥 팀 구성 및 역할
 
-<p align="center"><img src="./images/team.png" alt="팀 구성 및 역할" width="720"></p>
+<p align="center"><img src="./images/team.png" alt="팀 구성 및 역할" width="900"></p>
 
 ## 📂 저장소 구성
 
